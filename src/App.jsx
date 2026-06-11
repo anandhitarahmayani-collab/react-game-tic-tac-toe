@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import PackingList from './latihan/latihan1';
 
 function Square({ value, onSquareClick }) {
   // Kasih warna beda buat X (Pink/Merah) dan O (Biru/Cyan)
@@ -56,6 +57,10 @@ export default function Board() {
         <Square value={squares[7]} onSquareClick={() => handleClick(7)} />
         <Square value={squares[8]} onSquareClick={() => handleClick(8)} />
       </div>
+      <div style={{ marginTop: '20px' }}>
+  <h3>Tugas React 1:</h3>
+  <PackingList />
+</div>
 
       <button 
         className="reset-btn"
