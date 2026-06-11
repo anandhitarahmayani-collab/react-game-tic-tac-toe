@@ -4,6 +4,7 @@ import PackingList2 from './latihan/latihan2';
 import Counter from './latihan/latihan3';
 import MyInput from './latihan/latihan4';
 import MyCheckbox from './latihan/latihan5';
+import Form from './latihan/latihan6';
 
 function Square({ value, onSquareClick }) {
   const textColor = value === 'X' ? '#ff4a5a' : value === 'O' ? '#00bac7' : '#fff';
@@ -94,6 +95,10 @@ export default function Board() {
       <div style={{ marginTop: '30px', paddingTop: '10px' }}>
         <h3>Tugas React 5:</h3>
         <MyCheckbox />
+      </div>
+      <div style={{ marginTop: '30px', borderTop: '1px solid #ccc', paddingTop: '20px' }}>
+        <h3>Tugas React 6:</h3>
+        <Form />
       </div>
     </div>
   );
