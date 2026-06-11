@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import PackingList from './latihan/latihan1';
+import PackingList1 from './latihan/latihan1';
+import PackingList2 from './latihan/latihan2';
 
 function Square({ value, onSquareClick }) {
-  // Kasih warna beda buat X (Pink/Merah) dan O (Biru/Cyan)
   const textColor = value === 'X' ? '#ff4a5a' : value === 'O' ? '#00bac7' : '#fff';
   
   return (
@@ -57,20 +57,29 @@ export default function Board() {
         <Square value={squares[7]} onSquareClick={() => handleClick(7)} />
         <Square value={squares[8]} onSquareClick={() => handleClick(8)} />
       </div>
-      <div style={{ marginTop: '20px' }}>
-  <h3>Tugas React 1:</h3>
-  <PackingList />
-</div>
 
-      <button 
-        className="reset-btn"
-        onClick={() => {
-          setSquares(Array(9).fill(null));
-          setXIsNext(true);
-        }}
-      >
-        Main Lagi 🔄
-      </button>
+      <div style={{ marginTop: '20px', marginBottom: '20px' }}>
+        <button 
+          className="reset-btn"
+          onClick={() => {
+            setSquares(Array(9).fill(null));
+            setXIsNext(true);
+          }}
+        >
+          Main Lagi 🔄
+        </button>
+      </div>
+
+      {/* Bagian Tugas Latihan */}
+      <div style={{ marginTop: '30px', borderTop: '1px solid #ccc', paddingTop: '20px' }}>
+        <h3>Tugas React 1:</h3>
+        <PackingList1 />
+      </div>
+
+      <div style={{ marginTop: '30px', paddingTop: '10px' }}>
+        <h3>Tugas React 2:</h3>
+        <PackingList2 />
+      </div>
     </div>
   );
 }
