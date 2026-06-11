@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import PackingList1 from './latihan/latihan1';
 import PackingList2 from './latihan/latihan2';
+import Counter from './latihan/latihan3';
 
 function Square({ value, onSquareClick }) {
   const textColor = value === 'X' ? '#ff4a5a' : value === 'O' ? '#00bac7' : '#fff';
@@ -79,6 +80,10 @@ export default function Board() {
       <div style={{ marginTop: '30px', paddingTop: '10px' }}>
         <h3>Tugas React 2:</h3>
         <PackingList2 />
+      </div>
+      <div style={{ marginTop: '30px', paddingTop: '10px' }}>
+        <h3>Tugas React 3:</h3>
+        <Counter />
       </div>
     </div>
   );
